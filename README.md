@@ -10,7 +10,7 @@
 
 **Demo video:** [▶ Watch the walkthrough on Google Drive](https://drive.google.com/file/d/17XeiNwPcn4ejvDy7pDUkYYB02UarDRlN/view?usp=sharing)
 
-**Live demo:** [career-os.vercel.app](https://careeros-five-sand.vercel.app)
+**Live demo:** [careeros-five-sand.vercel.app](https://careeros-five-sand.vercel.app)
 
 ---
 
